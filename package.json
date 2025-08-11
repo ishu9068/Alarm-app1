@@ -1,0 +1,12 @@
+{
+  "name": "alarm-app",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-schedule": "^2.1.1",
+    "socket.io": "^4.7.5",
+    "y": "^0.3.2"
+  }
+}

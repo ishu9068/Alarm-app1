@@ -1,0 +1,168 @@
+/* General Dark Theme */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #eee;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00d4ff;
+}
+
+/* Current Time */
+.current-row {
+  text-align: center;
+  font-size: 1.3em;
+  margin-bottom: 20px;
+}
+
+/* Input & Button Row */
+.set-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+#set-row input,
+#set-row button {
+  outline: none;
+}
+
+#set-row input {
+  background: #252525;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+#set-row button,
+#addAlarmBtn {
+  background: #00d4ff;
+  color: #121212;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#addAlarmBtn:hover {
+  background: #00a3cc;
+}
+
+/* Message Box */
+.message {
+  text-align: center;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: none;
+}
+
+.message.success {
+  background-color: #0f5132;
+  color: #d1e7dd;
+}
+
+.message.error {
+  background-color: #842029;
+  color: #f8d7da;
+}
+
+/* Alarm List */
+#alarmList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.alarm-item {
+  background: #1c1c1c;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alarm-item span {
+  font-size: 1.1em;
+}
+
+/* Controls (Buttons inside alarms) */
+.controls {
+  display: flex;
+  gap: 6px;
+}
+
+/* ON/OFF Button */
+.toggle-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #00ff85; /* Green ON */
+  color: #121212;
+  transition: 0.2s;
+}
+
+.toggle-btn.off {
+  background: #ff4d4d; /* Red OFF */
+  color: #fff;
+}
+
+.toggle-btn:hover {
+  opacity: 0.85;
+}
+
+/* Delete Button */
+.delete-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ff4d4d;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #e60000;
+}
+
+/* Stop Button */
+.stop-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  background: #ffae00;
+  border: none;
+  color: #121212;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.stop-btn:hover {
+  background: #cc8900;
+}

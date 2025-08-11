@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Alarm App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> Alarm App</h1>
+
+    <div class="current-row">
+      Current Time: <span id="currentTime">--:--:--</span>
+    </div>
+
+    <div class="set-row">
+      <input id="alarmTime" type="time" step="60" /> <!-- only hours & minutes -->
+      <button id="addAlarmBtn">Add Alarm</button>
+    </div>
+
+    <div id="message" class="message"></div>
+
+    <ul id="alarmList"></ul>
+
+    <div>
+      <button id="stopBtn" class="stop-btn" style="display:none;">Stop Alarm</button>
+    </div>
+
+    <audio id="alarmSound" src="alarm.mp3"></audio>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
