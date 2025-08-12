@@ -111,6 +111,7 @@
     try {
       alarmSound.loop = true;
       alarmSound.currentTime = 0;
+      alert("alert");
       alarmSound.play().catch(() => {});
     } catch {}
 
